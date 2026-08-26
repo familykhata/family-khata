@@ -1,2 +1,2 @@
 # family-khata
-Official website for Family Khata App
+Official website for Family Khata Book App
